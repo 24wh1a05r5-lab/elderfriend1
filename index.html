@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <title>Telugu Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="title">భాషను ఎంచుకోండి</h1>
+
+    <!-- Language Selection -->
+    <select id="language">
+        <option value="te-IN">తెలుగు</option>
+        <option value="en-US">English</option>
+    </select>
+
+    <button onclick="startAssistant()">Start</button>
+
+    <h2 id="welcome"></h2>
+
+    <div class="buttons">
+        <button onclick="callContact()">📞 కాల్ చేయండి</button>
+        <button onclick="saveContact()">💾 కాంటాక్ట్ సేవ్ చేయండి</button>
+    </div>
+
+    <p id="output"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
